@@ -193,6 +193,7 @@ My collection of LeetCode solutions, I hope you will find something useful!
 | [4068-maximize-meeting-earnings-with-idle-gaps](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4068-maximize-meeting-earnings-with-idle-gaps) |
 | [4072-total-sum-of-interaction-cost-in-tree-groups](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4072-total-sum-of-interaction-cost-in-tree-groups) |
 | [4083-stable-subarrays-with-equal-boundary-and-interior-sum](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4083-stable-subarrays-with-equal-boundary-and-interior-sum) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 | [4110-count-stable-subarrays](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4110-count-stable-subarrays) |
 | [4134-number-of-effective-subsequences](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4134-number-of-effective-subsequences) |
 | [4145-minimum-inversion-count-in-subarrays-of-fixed-length](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4145-minimum-inversion-count-in-subarrays-of-fixed-length) |
@@ -273,6 +274,7 @@ My collection of LeetCode solutions, I hope you will find something useful!
 | [4041-minimum-operations-to-form-subset-sum-ii](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4041-minimum-operations-to-form-subset-sum-ii) |
 | [4049-count-no-zero-pairs-that-sum-to-n](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4049-count-no-zero-pairs-that-sum-to-n) |
 | [4068-maximize-meeting-earnings-with-idle-gaps](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4068-maximize-meeting-earnings-with-idle-gaps) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 | [4128-total-waviness-of-numbers-in-range-ii](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4128-total-waviness-of-numbers-in-range-ii) |
 | [4134-number-of-effective-subsequences](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4134-number-of-effective-subsequences) |
 ## Math
@@ -461,6 +463,7 @@ My collection of LeetCode solutions, I hope you will find something useful!
 | [3957-sum-of-perfect-square-ancestors](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/3957-sum-of-perfect-square-ancestors) |
 | [4035-maximum-partition-factor](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4035-maximum-partition-factor) |
 | [4072-total-sum-of-interaction-cost-in-tree-groups](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4072-total-sum-of-interaction-cost-in-tree-groups) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -835,6 +838,7 @@ My collection of LeetCode solutions, I hope you will find something useful!
 | [3806-maximum-bitwise-and-after-increment-operations](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [4027-elevator-requests-iii](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4027-elevator-requests-iii) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 | [4134-number-of-effective-subsequences](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4134-number-of-effective-subsequences) |
 ## Bitmask
 |  |
@@ -1061,6 +1065,7 @@ My collection of LeetCode solutions, I hope you will find something useful!
 | [3854-maximum-profit-from-trading-stocks-with-discounts](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/3854-maximum-profit-from-trading-stocks-with-discounts) |
 | [3957-sum-of-perfect-square-ancestors](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/3957-sum-of-perfect-square-ancestors) |
 | [4072-total-sum-of-interaction-cost-in-tree-groups](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4072-total-sum-of-interaction-cost-in-tree-groups) |
+| [4100-minimum-cost-path-with-even-xor-parity](https://github.com/ngongocthinh159/Leetcode-Solutions/tree/master/4100-minimum-cost-path-with-even-xor-parity) |
 ## Divide and Conquer
 |  |
 | ------- |
