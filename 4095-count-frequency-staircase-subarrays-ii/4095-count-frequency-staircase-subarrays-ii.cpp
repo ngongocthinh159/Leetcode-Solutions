@@ -30,16 +30,17 @@ public:
                 if (k * (k + 1) / 2 > (n - i)) break;
                 int idx = p.first;
                 int x = p.second;
-                firstBandIdx = min(firstBandIdx, 
-                    (toIdxInList[x] + k < toIdxList[x].size()) ? 
-                        toIdxList[x][toIdxInList[x] + k] : 
-                        n);
+                // firstBandIdx = min(firstBandIdx, 
+                //     (toIdxInList[x] + k < toIdxList[x].size()) ? 
+                //         toIdxList[x][toIdxInList[x] + k] : 
+                //         n);
                 firstOkIdx = max(firstOkIdx,
                     (toIdxInList[x] + (k - 1) < toIdxList[x].size()) ? 
                         toIdxList[x][toIdxInList[x] + (k - 1)] : 
                         n + 1);
 
-                if (firstOkIdx <= firstBandIdx && (firstOkIdx - i + 1 == k * (k + 1) / 2)) ans++;
+                // if (firstOkIdx <= firstBandIdx && (firstOkIdx - i + 1 == k * (k + 1) / 2)) ans++;
+                if ((firstOkIdx - i + 1 == k * (k + 1) / 2)) ans++;
 
                 k++;
             }
